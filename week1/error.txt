@@ -1,0 +1,5 @@
+Initially i faced issues with indentation as in c language as we are not that strict with indentation so to get habituated with it i practiced to write code.
+And another one was eventhough the code got sucessfully executed outfile didnot open directly.
+I accidentally saved the original frame instead of the processed frame after drawing the rectangle and adding the text. When I checked the output video, I realised that my modifications were not appearing. I corrected it by passing the modified frame to out.write()
+I used a fixed FPS value of 30 to calculate the timestamps. While testing with a different video, I realised that the displayed timestamps were incorrect. I corrected this by retrieving the actual FPS of the input video using cap.get(cv2.CAP_PROP_FPS) and using it in the timestamp calculation.
+these were few errors or issues i faced.
